@@ -1,2 +1,17 @@
-# node-mesh
-Mesh networking and infrastructure software powering the Node™ network.
+# Node Mesh
+
+Node Mesh powers the decentralized connectivity layer used by the Node™ network.
+
+## Features
+
+- WiFi distribution
+- Bandwidth aggregation
+- Mesh networking
+- Edge compute support
+
+Node Mesh integrates directly with BlackChain nodes to provide distributed infrastructure across edge devices.
+
+## Related Projects
+
+blackchain-node
+nexerra-core
